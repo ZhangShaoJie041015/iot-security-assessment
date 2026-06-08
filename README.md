@@ -26,3 +26,9 @@ The objective was to evaluate the security of a simulated IoT smart home environ
 ## Status
 
 Completed Academic Project
+
+## Report
+
+The full project report is available in the repository.
+
+- IoT-Smart-Home-Security-Assessment.pdf
